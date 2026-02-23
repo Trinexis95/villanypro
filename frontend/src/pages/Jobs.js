@@ -296,12 +296,12 @@ const Jobs = () => {
                   {user?.role === "admin" && (
                     <div>
                       <Label className="text-xs font-bold uppercase tracking-wider text-zinc-500">Hozzárendelt dolgozó</Label>
-                      <Select value={formData.assigned_worker_id} onValueChange={(value) => setFormData({ ...formData, assigned_worker_id: value })}>
+                      <Select value={formData.assigned_worker_id || undefined} onValueChange={(value) => setFormData({ ...formData, assigned_worker_id: value === "none" ? "" : value })}>
                         <SelectTrigger className="bg-zinc-950 border-zinc-800 text-white mt-1.5" data-testid="job-worker-select">
                           <SelectValue placeholder="Válasszon dolgozót" />
                         </SelectTrigger>
                         <SelectContent className="bg-zinc-900 border-zinc-800">
-                          <SelectItem value="">Nincs hozzárendelve</SelectItem>
+                          <SelectItem value="none">Nincs hozzárendelve</SelectItem>
                           {workers.map((w) => (
                             <SelectItem key={w.id} value={w.id}>{w.name}</SelectItem>
                           ))}
