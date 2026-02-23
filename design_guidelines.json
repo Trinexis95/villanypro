@@ -1,0 +1,211 @@
+{
+  "design_system": {
+    "identity": {
+      "name": "E1 Industrial",
+      "tone": "Precision, Power, Reliability, Technical",
+      "aesthetic": "Dark Industrial, Matte Finishes, High Contrast, Schematic"
+    },
+    "typography": {
+      "font_family": {
+        "headings": "\"Barlow Condensed\", sans-serif",
+        "body": "\"Inter\", sans-serif",
+        "data": "\"JetBrains Mono\", monospace"
+      },
+      "weights": {
+        "light": 300,
+        "regular": 400,
+        "medium": 500,
+        "bold": 700,
+        "black": 900
+      },
+      "scale": {
+        "h1": "text-5xl md:text-6xl font-black tracking-tighter uppercase",
+        "h2": "text-4xl md:text-5xl font-bold tracking-tight uppercase",
+        "h3": "text-2xl md:text-3xl font-bold tracking-tight",
+        "h4": "text-xl font-semibold tracking-normal uppercase",
+        "body_lg": "text-lg leading-relaxed",
+        "body_base": "text-base leading-relaxed text-zinc-400",
+        "body_sm": "text-sm leading-normal text-zinc-500",
+        "caption": "text-xs font-mono tracking-wider uppercase text-zinc-600"
+      },
+      "imports": [
+        "@import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@300;400;500;700;900&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');"
+      ]
+    },
+    "colors": {
+      "palette": {
+        "background": {
+          "default": "#09090B",
+          "card": "#121212",
+          "subtle": "#18181B",
+          "hover": "#27272A"
+        },
+        "foreground": {
+          "default": "#FFFFFF",
+          "muted": "#A1A1AA",
+          "dim": "#52525B"
+        },
+        "primary": {
+          "default": "#EAB308",
+          "hover": "#FACC15",
+          "foreground": "#000000",
+          "description": "Electric Amber - Use for primary actions, CTAs, and active states."
+        },
+        "secondary": {
+          "default": "#27272A",
+          "hover": "#3F3F46",
+          "foreground": "#FFFFFF",
+          "description": "Zinc Grey - Use for secondary buttons, borders, and backgrounds."
+        },
+        "accent": {
+          "default": "#0EA5E9",
+          "glow": "rgba(14, 165, 233, 0.5)",
+          "description": "Electric Arc Blue - Use for AI features, active indicators, and digital overlays."
+        },
+        "status": {
+          "success": "#22C55E",
+          "warning": "#F59E0B",
+          "error": "#EF4444",
+          "info": "#3B82F6"
+        },
+        "border": {
+          "default": "#27272A",
+          "subtle": "#18181B",
+          "active": "#52525B"
+        }
+      },
+      "gradients": {
+        "subtle_glow": "linear-gradient(180deg, rgba(234, 179, 8, 0.1) 0%, rgba(0, 0, 0, 0) 100%)",
+        "metallic": "linear-gradient(145deg, #18181b 0%, #09090b 100%)",
+        "overlay": "linear-gradient(to bottom, transparent, #09090B)"
+      }
+    },
+    "spacing": {
+      "container_padding": "p-6 md:p-8 lg:p-12",
+      "section_gap": "gap-8 md:gap-12",
+      "element_gap": "gap-4",
+      "corner_radius": {
+        "default": "rounded-sm",
+        "card": "rounded-md",
+        "button": "rounded-sm",
+        "full": "rounded-full"
+      },
+      "layout": {
+        "dashboard_grid": "grid grid-cols-1 md:grid-cols-12 gap-6",
+        "card_internal": "p-6 space-y-4"
+      }
+    },
+    "visual_enhancers": {
+      "shadows": {
+        "card": "0 1px 0 0 rgba(255, 255, 255, 0.1) inset, 0 4px 8px -2px rgba(0, 0, 0, 0.5)",
+        "glow": "0 0 15px -3px rgba(234, 179, 8, 0.3)",
+        "deep": "0 20px 25px -5px rgba(0, 0, 0, 0.5), 0 8px 10px -6px rgba(0, 0, 0, 0.5)"
+      },
+      "borders": {
+        "default": "border border-zinc-800",
+        "highlight": "border-l-4 border-yellow-500",
+        "grid": "divide-y divide-zinc-800 border-zinc-800"
+      },
+      "textures": {
+        "grid_pattern": "bg-[linear-gradient(to_right,#18181b_1px,transparent_1px),linear-gradient(to_bottom,#18181b_1px,transparent_1px)] bg-[size:4rem_4rem]",
+        "noise": "opacity-5 mix-blend-overlay"
+      }
+    }
+  },
+  "components": {
+    "buttons": {
+      "primary": "bg-yellow-500 text-black hover:bg-yellow-400 font-bold uppercase tracking-wider text-sm h-10 px-6 rounded-sm transition-all active:translate-y-[1px]",
+      "secondary": "bg-zinc-800 text-white border border-zinc-700 hover:bg-zinc-700 hover:border-zinc-600 font-medium text-sm h-10 px-6 rounded-sm transition-all",
+      "ghost": "bg-transparent text-zinc-400 hover:text-white hover:bg-zinc-800/50 h-10 px-4 rounded-sm transition-all",
+      "danger": "bg-red-900/20 text-red-500 border border-red-900/50 hover:bg-red-900/40 hover:text-red-400 font-medium text-sm h-10 px-6 rounded-sm"
+    },
+    "cards": {
+      "default": "bg-zinc-900 border border-zinc-800 shadow-xl rounded-md overflow-hidden relative group hover:border-zinc-700 transition-colors",
+      "metric": "bg-zinc-900/50 border border-zinc-800/50 p-6 rounded-md flex flex-col justify-between hover:bg-zinc-900 transition-colors",
+      "glass": "bg-black/40 backdrop-blur-xl border border-white/10 shadow-2xl rounded-md"
+    },
+    "inputs": {
+      "default": "bg-zinc-950 border border-zinc-800 text-white placeholder:text-zinc-600 focus:border-yellow-500 focus:ring-1 focus:ring-yellow-500 h-11 rounded-sm px-3 transition-colors",
+      "label": "text-xs font-bold uppercase tracking-wider text-zinc-500 mb-1.5 block"
+    },
+    "tables": {
+      "wrapper": "w-full overflow-hidden border border-zinc-800 rounded-md",
+      "header": "bg-zinc-900/50 border-b border-zinc-800 text-xs font-bold uppercase tracking-wider text-zinc-500 h-10 px-4 text-left",
+      "row": "border-b border-zinc-800 hover:bg-zinc-900/50 transition-colors h-14",
+      "cell": "px-4 py-3 text-sm text-zinc-300"
+    }
+  },
+  "layout_strategies": {
+    "dashboard": {
+      "grid": "grid grid-cols-1 md:grid-cols-12 gap-6 p-6",
+      "widgets": {
+        "summary": "col-span-12 md:col-span-3 h-32",
+        "chart_main": "col-span-12 md:col-span-8 lg:col-span-9 row-span-2 min-h-[400px]",
+        "list_side": "col-span-12 md:col-span-4 lg:col-span-3 row-span-2 h-full"
+      }
+    },
+    "landing": {
+      "hero": "min-h-[90vh] flex flex-col justify-center items-start relative overflow-hidden bg-black",
+      "section": "py-24 px-6 md:px-12 max-w-7xl mx-auto"
+    }
+  },
+  "image_assets": {
+    "hero_backgrounds": [
+      {
+        "url": "https://images.pexels.com/photos/8488029/pexels-photo-8488029.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "alt": "Close up of switchboard wiring",
+        "usage": "Login page background, Landing Hero overlay"
+      },
+      {
+        "url": "https://images.pexels.com/photos/27928762/pexels-photo-27928762.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "alt": "Electrician drilling",
+        "usage": "About section, Service highlights"
+      }
+    ],
+    "placeholders": {
+      "tools": [
+        "https://images.unsplash.com/photo-1753947687461-4b80f5ce4155?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1NTJ8MHwxfHNlYXJjaHwxfHxpbmR1c3RyaWFsJTIwdG9vbHMlMjBzY3Jld2RyaXZlciUyMHBsaWVycyUyMGRyaWxsfGVufDB8fHx8MTc3MTgzMzEwOXww&ixlib=rb-4.1.0&q=85",
+        "https://images.unsplash.com/photo-1745449064670-94bd0fc13df8?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1NTJ8MHwxfHNlYXJjaHw0fHxpbmR1c3RyaWFsJTIwdG9vbHMlMjBzY3Jld2RyaXZlciUyMHBsaWVycyUyMGRyaWxsfGVufDB8fHx8MTc3MTgzMzEwOXww&ixlib=rb-4.1.0&q=85"
+      ],
+      "office": [
+        "https://images.unsplash.com/photo-1771270759486-1f7703945072?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA3MDR8MHwxfHNlYXJjaHwxfHxtb2Rlcm4lMjBkYXJrJTIwb2ZmaWNlJTIwbWVldGluZyUyMHJvb20lMjBlbGVjdHJpY2lhbiUyMGJ1c2luZXNzfGVufDB8fHx8MTc3MTgzMzExMHww&ixlib=rb-4.1.0&q=85"
+      ]
+    }
+  },
+  "motion_and_interaction": {
+    "transitions": "transition-all duration-200 ease-out",
+    "hover_effects": "hover:border-yellow-500/50 hover:shadow-[0_0_15px_-3px_rgba(234,179,8,0.2)]",
+    "loading": {
+      "spinner": "animate-spin text-yellow-500",
+      "skeleton": "animate-pulse bg-zinc-800 rounded-sm"
+    }
+  },
+  "libraries_and_tools": {
+    "icons": "lucide-react (Default), @heroicons/react (for UI)",
+    "charts": "recharts (wrapped in Shadcn/ui charts)",
+    "date_handling": "date-fns",
+    "tables": "@tanstack/react-table (via shadcn data-table)",
+    "forms": "react-hook-form + zod"
+  },
+  "instructions_to_main_agent": {
+    "theme_setup": "Force DARK mode by default. In `tailwind.config.js`, keep darkMode: 'class' but apply the dark class to the HTML tag in `index.html` or `App.js` initially. The UI is designed for dark mode first.",
+    "font_setup": "Update `index.css` to import Barlow Condensed, Inter, and JetBrains Mono. Set CSS variables for fonts.",
+    "component_overrides": "Do not use default Shadcn rounded-lg. Override radius to `0.25rem` (rounded-sm) or `0.375rem` (rounded-md) for a sharper, industrial look. Update `globals.css` radius variable.",
+    "layout_rules": "Use the 'Bento Grid' strategy for the Dashboard. Don't just stack cards. Use col-span to create interesting mosaic layouts.",
+    "language": "All static text MUST be in Hungarian. Use a translation file or constant object if possible, but hardcoding Hungarian for the MVP is acceptable if cleaner.",
+    "ai_integration": "Mock the AI quote generation with a timeout and a 'typing' effect that fills in a detailed bill of materials."
+  },
+  "universal_guidelines": {
+    "general": [
+      "No gradients for text.",
+      "No rounded-xl or rounded-2xl (too friendly). Keep it sharp.",
+      "Use 'zinc' slate for greys (neutral, slightly blue-ish cool grey) to match the industrial steel vibe.",
+      "Input fields should look like machine inputs - dark background, light border on focus."
+    ],
+    "accessibility": [
+      "Ensure Yellow text is not used on White backgrounds.",
+      "Use Yellow on Black/Zinc-900 only.",
+      "All interactive elements must have `data-testid`."
+    ]
+  }
+}
